@@ -1,0 +1,9 @@
+services:
+  hetzner-exporter:
+    build: .
+    environment:
+      HETZNER_TOKEN: ${HETZNER_TOKEN}
+      HETZNER_SCOPE: "default"
+    ports:
+      - "9502:9502"
+    restart: unless-stopped
